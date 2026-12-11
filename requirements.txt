@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-openai
+langgraph
+google-adk
+litellm
+google-genai
+pydantic
+pandas
+python-dotenv
